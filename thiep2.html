@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Graduation Ceremony — Đặng Hải Anh</title>
+<meta name="description" content="Thân mời bạn đến dự Lễ Tốt Nghiệp của Đặng Hải Anh." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Belleza&family=Bodoni+Moda&family=Chonburi&family=Gelasio:wght@400;600;700&family=Montserrat:wght@700&family=Mr+De+Haviland&family=Rokkitt:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --w:min(100vw, max(480px, 68.8svh));   /* bề ngang thiệp */
+  --u:calc(var(--w) / 892);              /* 1 đơn vị = 1px trên ảnh mẫu rộng 892px */
+  --du:max(0px, 100svh - 1297 * var(--u)); /* phần dư khi màn hình cao hơn tỉ lệ mẫu */
+  --kem:#fffde9; --kem2:#fff8e4; --nau:#3e2c24; --muc:#2f2019; --do:#8e1512;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#1d1714;color:var(--muc)}
+img,svg{display:block}
+.page{width:var(--w);margin:0 auto;overflow:hidden}
+.man{position:relative;overflow:hidden}
+.abs{position:absolute}
+
+/* chữ khoét chấm bi + ziczac; ô hoạ tiết cao đúng 1 dòng chữ */
+.vui{
+  font-family:Chonburi,serif;font-weight:400;text-transform:uppercase;line-height:1.3;color:transparent;
+  -webkit-text-stroke:.045em var(--c);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' fill='%23fff3d8'%3E%3Cpath d='M0 72l7.5-6 7.5 6 7.5-6 7.5 6 7.5-6 7.5 6 7.5-6 7.5 6' fill='none' stroke='%23fff3d8' stroke-width='3.4'/%3E%3Ccircle cx='8' cy='51' r='3'/%3E%3Ccircle cx='20' cy='42' r='2.6'/%3E%3Ccircle cx='31' cy='54' r='3'/%3E%3Ccircle cx='43' cy='44' r='2.6'/%3E%3Ccircle cx='54' cy='53' r='3'/%3E%3Ccircle cx='14' cy='88' r='2.2'/%3E%3Ccircle cx='45' cy='86' r='2.2'/%3E%3C/svg%3E") 0 0/.6em 1.3em var(--c);
+  -webkit-background-clip:text;background-clip:text;
+}
+.vui::first-letter{font-size:1.18em}
+
+/* ---------- MÀN 1: PHONG BÌ ---------- */
+.m1{height:max(100svh, 1297 * var(--u));background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 146 191' fill='%238b7368'%3E%3Cpath id='s' d='M112 38l5.3 11.7 12.7 1.5-9.4 8.7 2.5 12.6-11.1-6.3-11.1 6.3 2.5-12.6-9.4-8.7 12.7-1.5z'/%3E%3Cuse href='%23s' x='-73' y='95.5'/%3E%3C/svg%3E")
+  calc(148 * var(--u)) 0/calc(146 * var(--u)) auto var(--kem)}
+.m1 .vai{left:0;top:0;bottom:0;width:calc(76 * var(--u));background:#49382b}
+.m1 .ren{left:calc(64 * var(--u));top:0;bottom:0;width:calc(90 * var(--u));
+  background:url(img/thiep2/lace.webp) 0 0/100% auto;filter:drop-shadow(0 0 2px rgba(60,40,20,.35))}
+.m1 .day{left:calc(208 * var(--u));top:0;width:calc(40 * var(--u))}
+.m1 .dt{left:calc(192 * var(--u));top:calc(84 * var(--u));width:calc(84 * var(--u))}
+.m1 .are{left:calc(272 * var(--u));top:calc(112 * var(--u));font:calc(41 * var(--u))/1.13 "Bodoni Moda",serif;color:#1c1512}
+.m1 .are i{display:block;font:calc(62 * var(--u))/.5 "Mr De Haviland",cursive}
+.m1 .moc{left:calc(592 * var(--u));top:calc(54 * var(--u));width:calc(292 * var(--u))}
+.m1 .moc-anh{left:calc(643 * var(--u));top:calc(194 * var(--u));width:calc(122 * var(--u));height:calc(70 * var(--u));
+  object-fit:cover;object-position:50% 22%;transform:rotate(-15.5deg)}
+.m1 .tua{left:calc(180 * var(--u));top:calc(340 * var(--u) + var(--du) * .3);width:calc(526 * var(--u));text-align:right}
+.m1 .tua .vui{--c:var(--do);font-size:calc(68 * var(--u));white-space:nowrap}
+.m1 .tua p{font:calc(57 * var(--u))/1 Belleza,sans-serif;color:#17110f}
+.m1 .thu{left:calc(173 * var(--u));top:calc(661 * var(--u) + var(--du) * .55);width:calc(536 * var(--u))}
+.m1 .thu img{width:100%}
+.m1 .thu .sap{position:absolute;left:38%;top:42.5%;width:25%;transition:transform .25s;animation:nhip 2.4s ease-in-out infinite}
+.m1 .thu:hover .sap{transform:scale(1.06)}
+.m1 .thu:focus-visible{outline:3px solid var(--do);outline-offset:4px}
+@keyframes nhip{50%{scale:1.05}}
+
+/* hiện lần lượt khi mở trang: chỉnh số giây ở --t để đổi thứ tự / nhanh chậm */
+.m1 .day,.m1 .dt,.m1 .are,.m1 .moc,.m1 .moc-anh,.m1 .tua>*,.m1 .thu{animation:hienra 1.4s ease-out var(--t) both}
+.m1 .day,.m1 .dt{--t:.4s;--y:-40px}
+.m1 .are{--t:1.4s}
+.m1 .moc,.m1 .moc-anh{--t:2.4s;--y:-24px}
+.m1 .tua .vui{--t:3.4s}
+.m1 .tua p{--t:4.4s}
+.m1 .thu{--t:5.4s}
+@keyframes hienra{from{opacity:0;translate:0 var(--y,20px)}}
+
+/* ---------- MÀN 2: KHUNG REN BẦU DỤC ---------- */
+.linen{background:url(img/thiep2/linen.webp) 0 0/calc(480 * var(--u))}
+.m2{height:max(100svh, 1297 * var(--u));background:
+  url(img/thiep2/linen.webp) 0 0/calc(480 * var(--u));display:grid;place-items:center}
+.m2::before{content:"";position:absolute;inset:47.5% 0 0;background:
+  radial-gradient(circle,#46361f 27%,transparent 29%) 0 0/calc(100 * var(--u)) calc(100 * var(--u)),
+  radial-gradient(circle,#46361f 27%,transparent 29%) calc(50 * var(--u)) calc(50 * var(--u))/calc(100 * var(--u)) calc(100 * var(--u)),var(--kem2);
+  background-size:calc(100 * var(--u)) calc(100 * var(--u))}
+.oval{position:relative;width:calc(780 * var(--u));text-align:center}
+.oval>img{width:100%}
+.oval div{position:absolute;inset:39.5% 0 auto}
+.oval .vui{--c:#3b3021;font-size:calc(63 * var(--u));line-height:1.3}
+.oval svg{width:46%;margin:calc(44 * var(--u)) auto 0}
+
+/* ---------- MÀN 3: THÔNG TIN ---------- */
+.m3{min-height:max(100svh, 1257 * var(--u));display:grid;place-items:center;padding:calc(26 * var(--u)) 0}
+.m3>svg{position:absolute;inset:0;width:100%;height:100%;stroke:#fffaea;stroke-width:calc(38 * var(--u));stroke-linecap:round}
+.m3>svg path{vector-effect:non-scaling-stroke}
+.tam{position:relative;width:calc(722 * var(--u));min-height:max(1095 * var(--u), 76svh);
+  padding:calc(118 * var(--u)) calc(46 * var(--u)) calc(110 * var(--u));text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tam>svg.nen{position:absolute;inset:0;width:100%;height:100%;fill:var(--kem2)}
+.tam>*:not(.nen){position:relative}
+.tam h2{font:600 calc(53 * var(--u))/1.27 Gelasio,serif;letter-spacing:.13em;margin-right:-.13em;text-transform:uppercase}
+.tam h2 svg{position:absolute;width:calc(104 * var(--u));right:calc(68 * var(--u));top:calc(-36 * var(--u))}
+.ten{--c:#3d2a22;font-size:calc(62 * var(--u));margin-top:calc(38 * var(--u));text-wrap:balance}
+.ten::first-letter{font-size:1em}
+.moi{font:max(24px, 46 * var(--u))/1.2 "Alex Brush",cursive;margin-top:calc(56 * var(--u))}
+.khach{min-width:calc(398 * var(--u));max-width:100%;border:1px solid #cfc6ae;border-radius:99px;margin-top:calc(8 * var(--u));
+  padding:calc(16 * var(--u)) calc(34 * var(--u));font:700 max(15px, 29 * var(--u))/1.25 Montserrat,sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+.thang,.nam{font:max(13px, 27 * var(--u))/1.2 Rokkitt,serif;letter-spacing:.24em;margin-right:-.24em;text-transform:uppercase}
+.thang{margin-top:calc(46 * var(--u))}
+.nam{letter-spacing:.12em;margin-right:-.12em}
+.ngay{display:flex;align-items:center;gap:calc(28 * var(--u));margin:calc(4 * var(--u)) 0}
+.ngay span{width:max(76px, 138 * var(--u));border:solid var(--muc);border-width:1.5px 0;padding:calc(11 * var(--u)) 0;
+  font:max(12.5px, 25 * var(--u))/1.2 Gelasio,serif;white-space:nowrap}
+.ngay b{font:700 calc(78 * var(--u))/1 Gelasio,serif;font-variant-numeric:lining-nums}
+.noi{font:600 max(14px, 27 * var(--u))/1.3 Rokkitt,serif;letter-spacing:.03em;margin-top:calc(36 * var(--u))}
+.loi{font:max(13px, 19.5 * var(--u))/1.35 Rokkitt,serif;margin-top:calc(44 * var(--u));width:calc(630 * var(--u));max-width:100%;text-wrap:balance}
+@media(max-width:480px){.loi{width:calc(560 * var(--u))}}
+
+/* ---------- MÀN 4: ẢNH ---------- */
+.bi{background:radial-gradient(circle,#4a3517 25%,transparent 28.5%) calc(66 * var(--u)) calc(9 * var(--u))/calc(194 * var(--u)) calc(194 * var(--u)),
+  radial-gradient(circle,#4a3517 25%,transparent 28.5%) calc(-31 * var(--u)) calc(-88 * var(--u))/calc(194 * var(--u)) calc(194 * var(--u)),var(--kem2)}
+.bi{--r:calc(26 * var(--u));background-image:radial-gradient(circle,#4a3517 calc(var(--r) - 1px),transparent calc(var(--r) + 1px)),radial-gradient(circle,#4a3517 calc(var(--r) - 1px),transparent calc(var(--r) + 1px))}
+.dai{height:calc(130 * var(--u))}
+.dai+.linen{height:calc(80 * var(--u))}
+.m4{height:calc(1215 * var(--u))}
+.m4 .khung{inset:0;width:100%;height:100%;fill:var(--nau)}
+.phim{left:calc(200 * var(--u));top:calc(105 * var(--u));width:calc(330 * var(--u));background:#fff;transform:rotate(11.5deg);
+  padding:calc(20 * var(--u)) calc(22 * var(--u)) calc(20 * var(--u)) calc(22 * var(--u));box-shadow:0 2px 8px rgba(40,25,15,.25)}
+.phim img{width:100%;height:calc(292 * var(--u));object-fit:cover}
+.phim img+img{margin-top:calc(14 * var(--u))}
+.phim i{position:absolute;writing-mode:vertical-rl;font:700 calc(11 * var(--u))/calc(20 * var(--u)) Montserrat,sans-serif;color:#1b1512;white-space:nowrap}
+.po{left:calc(353 * var(--u));top:calc(455 * var(--u));width:calc(388 * var(--u));height:calc(452 * var(--u));transform:rotate(-7.5deg);
+  background:linear-gradient(#402d25 45%,rgba(64,45,37,.35));border:1px solid rgba(50,32,24,.6);padding:calc(22 * var(--u)) calc(17 * var(--u))}
+.po img{width:100%;height:calc(334 * var(--u));object-fit:cover;object-position:50% 30%;border:1px solid #fff6e2}
+.see{left:0;right:0;bottom:calc(66 * var(--u));text-align:center;font-size:calc(108 * var(--u));white-space:nowrap;line-height:1.3}
+.see .vui{position:relative;display:inline-block;--c:#fff3d8;filter:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 130' fill='%233e2c24'%3E%3Cpath d='M0 72l7.5-6 7.5 6 7.5-6 7.5 6 7.5-6 7.5 6 7.5-6 7.5 6' fill='none' stroke='%233e2c24' stroke-width='2.4'/%3E%3Ccircle cx='8' cy='51' r='2.4'/%3E%3Ccircle cx='20' cy='42' r='2'/%3E%3Ccircle cx='31' cy='54' r='2.4'/%3E%3Ccircle cx='43' cy='44' r='2'/%3E%3Ccircle cx='54' cy='53' r='2.4'/%3E%3C/svg%3E")}
+.see .vui::first-letter,.see .vien::first-letter{font-size:1em}
+.see .vien{position:absolute;left:0;right:0;top:0;font-family:Chonburi,serif;line-height:1.3;color:var(--nau);-webkit-text-stroke:.24em var(--nau);paint-order:stroke;stroke-linejoin:round}
+
+/* hiện dần khi cuộn tới */
+.hien{opacity:0;translate:0 24px;transition:opacity .9s ease,translate .9s ease}
+.hien.thay{opacity:1;translate:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.m1 *{animation:none!important}.hien{opacity:1;translate:none;transition:none}}
+</style>
+<noscript><style>.hien{opacity:1;translate:none}</style></noscript>
+</head>
+<body>
+<main class="page">
+
+  <!-- ================= MÀN 1: PHONG BÌ ================= -->
+  <header class="man m1">
+    <div class="abs vai"></div>
+    <div class="abs ren"></div>
+    <svg class="abs day" viewBox="0 0 40 100" fill="none" stroke="#4a121a" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M20-6c10 3 10 7 0 9s-8 7 1 9 9 7 0 9-8 7 1 9 8 7 0 9-7 7 1 9 5 10 0 22-1 18 0 28"/></svg>
+    <img class="abs dt" src="img/thiep2/phone.webp" alt="" />
+    <p class="abs are">ARE<br />YOU<i>ready</i></p>
+    <!-- Ảnh trong móc khoá: đổi src -->
+    <img class="abs moc-anh" src="web/g8.jpg" alt="" />
+    <img class="abs moc" src="img/thiep2/keychain.webp" alt="" />
+    <div class="abs tua">
+      <h1 class="vui">Graduation</h1>
+      <p>Ceremony</p>
+    </div>
+    <a class="abs thu" href="#thiep" aria-label="Mở thiệp mời">
+      <img src="img/thiep2/envelope.webp" alt="" />
+      <img class="sap" src="img/thiep2/seal.webp" alt="" />
+    </a>
+  </header>
+
+  <!-- ================= MÀN 2: KHUNG REN ================= -->
+  <section class="man m2" id="thiep">
+    <div class="oval hien">
+      <img src="img/thiep2/oval.webp" alt="" />
+      <div>
+        <p class="vui">Graduation</p>
+        <p class="vui">Ceremony</p>
+        <svg viewBox="0 0 360 66" fill="none" stroke="#3b3021" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 32c20 16 44 10 70 4s44 4 70 6M218 36c26 2 40-14 68-10s46 14 72-2"/><path d="M110 30 180 2l66 28-29 7M110 30l33 9"/><path d="M144 32c20-9 54-9 73 0v22c-20 11-54 11-73 0zM144 38c20-9 54-9 73 0"/><path d="M130 24v24m0 0c-5 5-5 10-1 14 6-3 6-9 1-14z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MÀN 3: THÔNG TIN (sửa chữ ở đây) ================= -->
+  <section class="man m3 linen">
+    <svg viewBox="0 0 892 1257" preserveAspectRatio="none" aria-hidden="true"><path d="M209 20h0M676 0h0M876-4h0M22 163h0M861 353h0M81 597h0M876 789h0M22 957h0M599 1156h0M314 1190h0M861 1146h0"/></svg>
+    <div class="tam">
+      <svg class="nen" viewBox="0 0 722 1095" preserveAspectRatio="none" aria-hidden="true"><path d="M6,46C6 25 13 21 24 14C35 7 40 8 59 11C78 14 91 30 119 29C147 28 168 5 199 4C230 3 243 26 274 26C305 26 323 4 354 4C385 4 397 25 429 26C461 27 484 10 514 11C544 12 555 30 579 31C603 32 613 19 634 17C655 15 673 15 686 21C699 27 696 36 698 49C700 62 691 69 694 84C697 99 710 105 711 124C712 143 697 155 697 179C697 203 714 216 711 244C708 272 684 289 682 319C680 349 702 358 701 394C700 430 678 459 679 499C680 539 703 559 704 594C705 629 681 644 682 674C683 704 712 710 711 744C710 778 680 810 679 844C678 878 701 891 704 914C707 937 691 938 694 959C697 980 715 999 717 1019C719 1039 716 1048 706 1059C696 1070 686 1073 669 1072C652 1071 642 1054 619 1054C596 1054 584 1073 554 1071C524 1069 505 1043 469 1046C433 1049 410 1081 374 1084C338 1087 323 1057 289 1059C255 1061 236 1090 204 1092C172 1094 158 1069 129 1067C100 1065 80 1082 59 1081C38 1080 30 1073 22 1062C14 1051 13 1045 19 1024C25 1003 51 991 51 959C51 927 16 903 17 864C18 825 53 804 54 764C55 724 21 702 22 664C23 626 59 608 59 574C59 540 25 527 22 494C19 461 49 441 46 409C43 377 12 364 9 334C6 304 31 289 31 259C31 229 8 212 7 184C6 156 24 147 24 119C24 91 6 67 6 46Z"/></svg>
+      <h2>Graduation<br />Ceremony
+        <svg viewBox="0 0 104 46" fill="#3d2a22" aria-hidden="true"><path d="M2 6 56 0l46 20-52 5zM24 17l26 11 30-4-3 13c-14-5-30-8-49-9z"/><path d="M84 21l3 1-1 22-3 1z"/></svg>
+      </h2>
+      <p class="vui ten">Đặng Hải Anh</p>
+      <p class="moi">Thân mời</p>
+      <p class="khach" id="khach">Trần Anh Khoa</p>
+      <p class="thang">Tháng 1</p>
+      <div class="ngay"><span>CHỦ NHẬT</span><b>26</b><span>9:30 - 11:30</span></div>
+      <p class="nam">2027</p>
+      <p class="noi">Sân trường - THPT Chuyên Hạ Long</p>
+      <p class="loi">Hy vọng trong những bức ảnh thanh xuân của mình sẽ có sự xuất hiện của bạn. Sự hiện diện của bạn tại buổi lễ là niềm vinh hạnh đối với mình !!</p>
+    </div>
+  </section>
+
+  <!-- ================= MÀN 4: ẢNH ================= -->
+  <div class="bi dai"></div><div class="linen"></div>
+  <section class="man m4 bi">
+    <svg class="abs khung" viewBox="0 0 892 1215" preserveAspectRatio="none" aria-hidden="true"><path fill-rule="evenodd" d="M0 0H892V1215H0Z M56,84C56 63 64 59 76 52C88 45 93 46 114 49C134 52 148 68 179 67C209 66 231 43 265 42C298 41 312 64 346 64C379 64 399 42 432 42C466 42 479 63 513 64C548 65 573 48 605 49C638 50 649 68 675 69C701 70 712 57 735 55C757 53 777 53 791 59C805 65 802 74 804 87C806 99 796 106 800 121C803 136 817 142 818 161C819 180 803 191 803 215C803 239 821 252 818 280C815 307 789 324 787 354C784 384 808 392 807 428C806 464 782 492 783 532C784 572 809 591 810 626C811 661 785 676 787 705C788 735 819 741 818 775C817 808 784 840 783 874C782 907 807 920 810 943C814 966 796 967 800 987C803 1008 822 1027 824 1047C827 1067 823 1076 812 1086C802 1097 791 1100 773 1099C754 1098 743 1081 719 1081C694 1081 681 1100 648 1098C616 1096 595 1071 557 1074C518 1077 493 1108 454 1111C415 1114 399 1084 362 1086C325 1088 305 1117 270 1119C236 1121 221 1096 189 1094C158 1092 136 1109 114 1108C91 1107 82 1100 74 1089C65 1078 64 1073 71 1052C77 1031 105 1019 105 987C105 956 67 932 68 893C69 855 107 834 108 794C109 755 73 733 74 695C75 658 114 640 114 606C114 573 77 560 74 527C71 494 103 475 100 443C96 411 63 398 60 369C56 339 83 324 83 294C83 265 59 248 58 220C56 192 76 184 76 156C76 128 56 104 56 84Z"/></svg>
+    <div class="abs phim hien">
+      <img src="web/g4.jpg" alt="Ảnh tốt nghiệp 1" loading="lazy" />
+      <img src="web/g5.jpg" alt="Ảnh tốt nghiệp 2" loading="lazy" />
+      <i style="left:0;top:7%">→ 13</i><i style="left:0;top:34%">→ 13A</i><i style="left:0;top:60%">→ 14</i><i style="left:0;top:86%">→ 14A</i>
+      <i style="right:0;top:16%">FILM NEGATIVE</i><i style="right:0;top:54%">FILM NEGATIVE</i>
+    </div>
+    <div class="abs po hien"><img src="web/g6.jpg" alt="Ảnh tốt nghiệp 3" loading="lazy" /></div>
+    <p class="abs see"><span class="vien" aria-hidden="true">SEE YOU!!</span><span class="vui">See you!!</span></p>
+  </section>
+</main>
+
+<script>
+/* Tên khách theo link: thiep2.html?ten=Minh%20Anh (cùng kiểu với index.html) */
+var ten = (new URLSearchParams(location.search).get('ten') || '').replace(/[_\s]+/g, ' ').trim().slice(0, 60);
+if (ten) document.getElementById('khach').textContent = ten;
+
+var io = new IntersectionObserver(function (es) {
+  es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('thay'); io.unobserve(e.target); } });
+}, { threshold: .15 });
+document.querySelectorAll('.hien').forEach(function (el) { io.observe(el); });
+</script>
+</body>
+</html>
