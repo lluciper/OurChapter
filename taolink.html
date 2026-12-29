@@ -97,7 +97,7 @@
 <script>
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var TRANG_MAC_DINH = 'https://lluciper.github.io/OurChapter/';
+  var TRANG_MAC_DINH = 'https://lluciper.github.io/OurChapter/thiep2.html';
   var toastTimer = null;
   var danhSach = [];
 
@@ -105,7 +105,7 @@
      đổi tên miền hay chuyển repo cũng không phải sửa gì. */
   function trangGoc() {
     if (location.protocol === 'file:') return TRANG_MAC_DINH;
-    return location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, '');
+    return location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, 'thiep2.html');
   }
 
   function toast(msg) {

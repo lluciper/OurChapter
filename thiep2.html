@@ -206,9 +206,22 @@ img,svg{display:block}
 </main>
 
 <script>
-/* Tên khách theo link: thiep2.html?ten=Minh%20Anh (cùng kiểu với index.html) */
-var ten = (new URLSearchParams(location.search).get('ten') || '').replace(/[_\s]+/g, ' ').trim().slice(0, 60);
+/* Tên khách theo link từ taolink.html: thiep2.html?ten=Minh%20Anh hoặc thiep2.html#Minh_Anh */
+function layTen() {
+  var t = new URLSearchParams(location.search).get('ten') || '';
+  if (!t && location.hash !== '#thiep') {
+    try { t = decodeURIComponent(location.hash.slice(1)); } catch (e) { t = ''; }  /* link hỏng: coi như không có tên */
+  }
+  return t.replace(/[+_\s]+/g, ' ').trim().slice(0, 60);
+}
+var ten = layTen();
 if (ten) document.getElementById('khach').textContent = ten;
+
+/* cuộn bằng JS để không ghi đè #Tên trên link, khách tải lại trang vẫn còn tên */
+document.querySelector('.thu').addEventListener('click', function (e) {
+  e.preventDefault();
+  document.getElementById('thiep').scrollIntoView();
+});
 
 var io = new IntersectionObserver(function (es) {
   es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('thay'); io.unobserve(e.target); } });
